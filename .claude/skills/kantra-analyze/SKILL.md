@@ -8,7 +8,7 @@ Utilize the command `/kantra-analyze` to perform analysis on application source 
 
 IMPORTANT: If the user makes changes to what you suggest, be sure to confirm the final results before continuing.
 
-Then, filter the `output.yaml` (using the schema in `reference.md`) using `yq` to extract all the violations found.
+Then, filter the `output.yaml` (using the schema in `reference.md`) using the scripts provided to extract all the violations found.
 
 IMPORTANT: If making a decision about the input directory, be sure to scope the input directory to only the relevant application code to avoid unnecessary processing of unrelated files.
 
